@@ -1,0 +1,40 @@
+
+[ERROR] Islem acilamadi: [System Process]
+[ERROR] Islem acilamadi: System
+[ERROR] Islem acilamadi: Secure System
+[ERROR] Islem acilamadi: Registry
+[ERROR] Islem acilamadi: smss.exe
+[ERROR] Islem acilamadi: csrss.exe
+[ERROR] Islem acilamadi: wininit.exe
+[ERROR] Islem acilamadi: services.exe
+[ERROR] Islem acilamadi: lsass.exe
+[ERROR] Islem acilamadi: Memory Compression
+[ERROR] Islem acilamadi: MpDefenderCoreService.exe
+[ERROR] Islem acilamadi: MsMpEng.exe
+[ERROR] Islem acilamadi: NisSrv.exe
+[ERROR] Islem acilamadi: SecurityHealthService.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Islem acilamadi: csrss.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Islem acilamadi: [System Process]
+[ERROR] Islem acilamadi: System
+[ERROR] Islem acilamadi: Secure System
+[ERROR] Islem acilamadi: Registry
+[ERROR] Islem acilamadi: smss.exe
+[ERROR] Islem acilamadi: csrss.exe
+[ERROR] Islem acilamadi: wininit.exe
+[ERROR] Islem acilamadi: services.exe
+[ERROR] Islem acilamadi: lsass.exe
+[ERROR] Islem acilamadi: Memory Compression
+[ERROR] Islem acilamadi: MpDefenderCoreService.exe
+[ERROR] Islem acilamadi: MsMpEng.exe
+[ERROR] Islem acilamadi: NisSrv.exe
+[ERROR] Islem acilamadi: SecurityHealthService.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Islem acilamadi: csrss.exe
+[ERROR] Islem acilamadi: svchost.exe
+[ERROR] Gecersiz uygulama yolu: .pdf
+[ERROR] Gecersiz uygulama yolu: .
