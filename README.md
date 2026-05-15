@@ -18,9 +18,9 @@ Proje, sistem servislerine zarar vermeden ve gereksiz arka plan müdahaleleri ya
 - Thread scheduling düzenlemeleri
 - GPU scheduling optimizasyonları
 - Modüler yapı
-- Native WinAPI tabanlı arayüz
 - Düşük kaynak tüketimi
 - Windows 10 & 11 desteği
+- Gerçek zamanlı kullanıcı arayüzü
 
 ---
 
@@ -29,10 +29,21 @@ Proje, sistem servislerine zarar vermeden ve gereksiz arka plan müdahaleleri ya
 | Teknoloji | Açıklama |
 |---|---|
 | Dil | C++ |
-| Arayüz | Native WinAPI |
+| Arayüz | Dear ImGui |
 | Platform | Windows 10 / 11 x64 |
 | Sistem Erişimi | Windows API |
+| Grafik Backend | DirectX |
 | Mimari | Modüler optimizasyon sistemi |
+
+---
+
+## Kullanılan Teknolojiler
+
+- C++
+- Dear ImGui
+- Windows API
+- DirectX
+- Win32
 
 ---
 
